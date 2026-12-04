@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrinkpro.dirtysouthagency.com/sitemap.xml
